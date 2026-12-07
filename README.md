@@ -36,9 +36,6 @@ O BL deve ser conectado conforme o circuito de iluminação do módulo; o resist
 | Confirmar | 27 |
 | Voltar | 19 |
 
-Os botões são momentâneos, ligados entre GPIO e GND, com pull-ups internos e debounce.
-
-**Bateria:** saída do divisor 1:2 no GPIO34, com GND comum. A montagem informada usa dois resistores de 1 MΩ; recomenda-se capacitor de 100 nF entre ADC e GND. Nunca conectar a bateria diretamente ao ADC. Ative a leitura em engrenagem → Bateria. A indicação é uma estimativa por tensão: 3,0 V = 0% e 4,2 V = 100%; não substitui a proteção da bateria.
 
 ## Compilar e gravar
 
@@ -61,8 +58,6 @@ Em Linux, com compilador C e Bash:
 bash tests/run_host.sh
 ```
 
-As suítes verificam botões, bateria, cronômetro/Pomodoro, persistência e navegação com hardware simulado. Para gerar prévias da interface, execute `bash tools/render_previews.sh` com Python e Pillow instalados.
-
 ## Organização
 
 - `components/`: display, gráficos, botões, estudo, armazenamento, interface, conectividade e bateria.
@@ -71,6 +66,3 @@ As suítes verificam botões, bateria, cronômetro/Pomodoro, persistência e nav
 - `tools/`: geração de fontes e prévias.
 - `docs/`: manual, arquitetura, validação e atribuições.
 
-Mais detalhes no [manual](docs/manual.md), na [arquitetura](docs/architecture.md) e no [registro de validação](docs/validation.md). A comparação da leitura real de bateria com multímetro e o teste real de Wi-Fi/SNTP ainda estão pendentes.
-
-Fontes e código de terceiros têm suas atribuições em [font-license.txt](docs/font-license.txt) e [st7796-attribution.txt](docs/st7796-attribution.txt).
