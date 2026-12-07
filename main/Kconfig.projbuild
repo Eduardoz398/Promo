@@ -1,0 +1,8 @@
+menu "PROMO"
+    config PROMO_BOOT_BUTTON_TEST
+        bool "Open button diagnostic at boot"
+        default n
+        help
+            Start on the D-pad test screen. Back returns to preferences.
+            Does not erase or replace stored study data.
+endmenu

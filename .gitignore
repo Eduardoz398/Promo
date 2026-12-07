@@ -1,0 +1,10 @@
+build/
+backups/
+sdkconfig.old
+managed_components/
+tools/previews/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
