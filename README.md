@@ -1,5 +1,5 @@
 # PROMO
-teste
+
 Dispositivo de estudos com **ESP32-WROOM (4 MB)**, display **TFT ST7796S de 3,5 polegadas** e seis botões físicos. Desenvolvido em C com **ESP-IDF**, com interface retrô em retrato (320 × 480).
 
 ## Funcionalidades
