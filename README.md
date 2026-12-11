@@ -29,13 +29,6 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 - Wi-Fi (2,4 GHz) para acertar data e hora via SNTP. Também é possível ajustar manualmente.
 - Todas as telas acessíveis pelos seis botões, sem touchscreen.
 
-## Componentes
-
-- ESP32-WROOM com flash de 4 MB
-- Display TFT ST7796S 3,5" SPI, 320 x 480 (retrato)
-- 6 botões momentâneos (push button)
-- Resistor de 330 ohms para o backlight do display
-- Protoboard e jumpers, cabo USB para alimentação e gravação
 
 ## Dependências
 
