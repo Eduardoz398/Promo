@@ -20,16 +20,6 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 - Weryck Lemos (Weryck-Lemos)
 - Julio Borges
 
-## Funcionalidades
-
-- Cadastro, edição e exclusão de disciplinas pelo teclado virtual na tela.
-- Cronômetro com pausa, retomada e encerramento, salvando cada sessão.
-- Pomodoro com foco, pausa curta, pausa longa e número de focos configuráveis.
-- Histórico persistente em flash (NVS) e gráficos por dia, semana e mês, com filtro por disciplina.
-- Wi-Fi (2,4 GHz) para acertar data e hora via SNTP. Também é possível ajustar manualmente.
-- Todas as telas acessíveis pelos seis botões, sem touchscreen.
-
-
 ## Dependências
 
 - ESP-IDF (desenvolvido com v6.1-dev-7651-gc712a0dde38), alvo ESP32
