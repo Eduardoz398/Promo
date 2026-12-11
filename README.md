@@ -78,7 +78,7 @@ O mapeamento está em [components/board/include/board.h](components/board/includ
 - `main/`: inicialização e ciclo principal
 - `tests/`: testes automatizados
 - `tools/`: geração de fontes e prévias das telas
-- `docs/`: manual, arquitetura, validação e atribuições
+- `docs/`: manual, esquemático arquitetura, validação e atribuições
 - `Evidencias/`: vídeos e imagens dos casos de teste
 - `stakeholders/`: vídeos com os stakeholders
 - `partitions.csv`, `sdkconfig.defaults`: configuração de partições e do projeto
