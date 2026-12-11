@@ -6,7 +6,7 @@ Trabalho final da disciplina de Projeto Integrado II da UFC: um sistema embarcad
 >
 > Descrição do sistema e requisitos, plano de testes, testes executados por outro grupo, avaliação de IHC, correções, normas aplicáveis e resultado final.
 >
-> Vídeos: [demonstração](stakeholders/PROMO_video_editado.mp4) · [stakeholders](stakeholders/PROMO_Diana_editado.mp4)
+> Vídeos: [stakeholder 1](stakeholders/PROMO_video_editado.mp4) · [stakeholder 2](stakeholders/PROMO_Diana_editado.mp4)
 >
 > 🧪 Evidências dos testes: [CT01 a CT18](Evidencias/)
 
