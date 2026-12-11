@@ -26,7 +26,7 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 - Cronômetro com pausa, retomada e encerramento, salvando cada sessão.
 - Pomodoro com foco, pausa curta, pausa longa e número de focos configuráveis.
 - Histórico persistente em flash (NVS) e gráficos por dia, semana e mês, com filtro por disciplina.
-- Wi-Fi opcional (2,4 GHz) para acertar data e hora via SNTP. Também é possível ajustar manualmente.
+- Wi-Fi (2,4 GHz) para acertar data e hora via SNTP. Também é possível ajustar manualmente.
 - Todas as telas acessíveis pelos seis botões, sem touchscreen.
 
 ## Componentes
@@ -36,34 +36,6 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 - 6 botões momentâneos (push button)
 - Resistor de 330 ohms para o backlight do display
 - Protoboard e jumpers, cabo USB para alimentação e gravação
-
-## Esquema de conexões
-
-Display (SPI, sem MISO):
-
-| Display | ESP32 |
-|---|---|
-| VCC | 3V3 |
-| GND | GND |
-| CS | GPIO5 |
-| RST | GPIO22 |
-| DC/RS | GPIO21 |
-| SDI/MOSI | GPIO23 |
-| SCK | GPIO18 |
-| BL | 3V3 (via resistor de 330 ohms) |
-
-Botões (um contato no GPIO, o outro no GND; pull-up interno do ESP32):
-
-| Botão | GPIO |
-|---|---|
-| Cima | 32 |
-| Baixo | 33 |
-| Esquerda | 25 |
-| Direita | 26 |
-| Confirmar | 27 |
-| Voltar | 19 |
-
-O mapeamento está em [components/board/include/board.h](components/board/include/board.h).
 
 ## Dependências
 
