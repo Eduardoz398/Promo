@@ -37,7 +37,3 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 - `Evidencias/`: vídeos e imagens dos casos de teste
 - `stakeholders/`: vídeos com os stakeholders
 - `partitions.csv`, `sdkconfig.defaults`: configuração de partições e do projeto
-
-## Licenças
-
-Atribuições de fonte e do driver ST7796 em [docs/font-license.txt](docs/font-license.txt) e [docs/st7796-attribution.txt](docs/st7796-attribution.txt).
