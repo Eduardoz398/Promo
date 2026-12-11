@@ -18,7 +18,7 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 
 - Eduardo Lobo (Eduardoz398)
 - Weryck Lemos (Weryck-Lemos)
-- Julio Borges
+- Julio Borges (Julio-Borges-de-Sousa)
 
 ## Dependências
 
