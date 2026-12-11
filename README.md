@@ -33,7 +33,7 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 - `main/`: inicialização e ciclo principal
 - `tests/`: testes automatizados
 - `tools/`: geração de fontes e prévias das telas
-- `docs/`: manual, esquemático arquitetura, validação e atribuições
+- `docs/`: esquemático, modelo 3d (.png + .STL)
 - `Evidencias/`: vídeos e imagens dos casos de teste
 - `stakeholders/`: vídeos com os stakeholders
 - `partitions.csv`, `sdkconfig.defaults`: configuração de partições e do projeto
