@@ -30,7 +30,7 @@ Ajudar estudantes a registrar e acompanhar o tempo de estudo sem depender de cel
 ## Estrutura do repositório
 
 - `Evidencias/`: vídeos e imagens dos casos de teste
-- `docs/`: esquemático, modelo 3d (.png + .STL)
+- `docs/`: esquemático, modelo 3d (.png + .STL), documento de projeto integrado I
 - `main/`: inicialização e ciclo principal
 - `tests/`: testes automatizados
 - `tools/`: geração de fontes e prévias das telas
