@@ -1,6 +1,6 @@
 # PROMO
 
-Trabalho final da disciplina de Projeto Integrado II da UFC: um sistema embarcado de estudos offline com ESP32, display TFT e seis botões.
+Trabalho final da disciplina de Projeto Integrado II 
 
 > ## 📄 [Leia o relatório técnico completo (PDF)](relatorio.pdf)
 >
